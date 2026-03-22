@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi there 👋
+## 💻 Python Developer focused on backend development and building practical solutions, with additional frontend skills. I work with Docker, PostgreSQL, and web technologies, and I’m interested in automation, data scraping, and creating my own services. I have experience with frontend development using HTML, CSS, JavaScript, and React, building user interfaces and integrating them with backend systems. I continuously improve my skills and enjoy tackling complex technical challenges.
+
+## 🚀 Open to new challenges, I strive to write clean, readable code and build projects that truly work.
+
+## 🔭 I'm currently working on developing hosting services, Telegram bots, and other small projects.
+
+## 🌱 I'm currently learning the Django framework and Django ORM
+
+### 👯 I am looking for opportunities to work at a company that is willing to hire a newcomer with ambition and determination.
 
 <!--
 **YevhenDubonos/YevhenDubonos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
