@@ -1,16 +1,26 @@
-# Hi there 👋
-## 💻 Python Developer focused on backend development and building practical solutions, with additional frontend skills. I work with Docker, PostgreSQL, and web technologies, and I’m interested in automation, data scraping, and creating my own services. I have experience with frontend development using HTML, CSS, JavaScript, and React, building user interfaces and integrating them with backend systems. I continuously improve my skills and enjoy tackling complex technical challenges.
+## 💻 Python Backend Developer
 
-## 🚀 Open to new challenges, I strive to write clean, readable code and build projects that truly work.
+I build practical backend solutions and have frontend experience.  
+Working with Docker, PostgreSQL, REST APIs, and modern web technologies.  
+Interested in automation, data scraping, and building my own services.
 
-## 🔭 I'm currently working on developing hosting services, Telegram bots, and other small projects.
+## 🚀 About Me
 
-## 🌱 I'm currently learning the Django framework and Django ORM
+I enjoy solving complex technical problems and writing clean, maintainable code.  
+Open to new challenges and always improving my skills.
 
-### 👯 I am looking for opportunities to work at a company that is willing to hire a newcomer with ambition and determination.
+#### 🌱 Currently learning Django and working with Django ORM
 
-<h2 align="left">Languages and Tools:</h2>
+### 👯 Open to opportunities
 
+Looking for a Junior Python Developer position where I can grow and contribute to real projects.
+
+### 🛠 Tech Stack
+
+- **Backend:** Python, Django (learning), REST APIs  
+- **Frontend:** HTML, CSS, JavaScript, React  
+- **Database:** PostgreSQL, MySQL  
+- **DevOps & Tools:** Docker, Git, Linux  
 
 <div style="display: flex; align-items: flex-start; align: center">
 <table align="center">
